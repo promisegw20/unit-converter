@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unit-converter/length</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <button type="button">
+            <img src="icons/menu.svg" alt="menu icon" width="30" height="30">
+        </button>
+
+        <nav class="menu">
+            <ul class="menu-links">
+                <li><img src="icons/home.svg " alt="home icon" width="25"><a href="index.html">Home</a></li>
+                <li><img src="icons/length.svg " alt="length icon" width="25"><a href="length.html">Length</a></li>
+                <li><img src="icons/mass.svg " alt="mass icon" width="25"><a href="mass.html">Mass</a></li>
+                <li><img src="icons/temperature.svg " alt="temperature icon" width="25"><a href="temperature.html">Temperature</a></li>
+                <li><img src="icons/time.svg " alt="time icon" width="25"><a href="time.html">Time</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="converter-head">
+            <img src="icons/speed.svg" alt="" width="100">
+            <h1>Speed Converter</h1>
+            <p>Convert between different speed units</p>
+        </div>
+
+        <div class="convert-result">
+            <h4>Enter value</h4>
+            <input type="text" name="collectValue" id="collectValue">
+
+            <div class="convertValues">
+                <h4>From</h4>
+                <select name="fromUnit" id="fromUnit">
+                    <option value="mile-per-hour">Mile per hour</option>
+                    <option value="metre-per-second">Metre per second</option>
+                    <option value="kilometre-per-hour">Kilometre per hour</option>
+                    <option value="knot">Knot</option>
+                    <option value="foot-per-second">Foot per second</option>
+                </select>
+
+                <h4>To</h4>
+                <select name="ToUnit" id="ToUnit">
+                    <option value="kilometre-per-hour">Kilometre per hour</option>
+                    <option value="mile-per-hour">Mile per hour</option>
+                    <option value="metre-per-second">Metre per second</option>
+                    <option value="knot">Knot</option>
+                    <option value="foot-per-second">Foot per second</option>
+                </select>
+            </div>
+
+            <button><img src="icons/convert.svg" alt="" width="18">Convert</button>
+            <div class="show-result">
+                <p>Result</p>
+                <input type="number" name="showResult" id="showResult" readonly>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
