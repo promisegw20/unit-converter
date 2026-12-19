@@ -1,0 +1,47 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url(fonts/Poppins-Regular.ttf) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url(fonts/Poppins-Medium.ttf) format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url(fonts/Poppins-SemiBold.ttf) format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url(fonts/Poppins-Bold.ttf) format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px soliid #ccc;
+    border-radius: 6px;
+    padding: 8px 12px;
+    width: 250px;
+    gap: 8px;
+    background: navy;
+}
+
+:root {
+    --bg-dark: #0d0d0d;
+    --card-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --text-muted: #a3a3a3;
+    --brand-orange: #ff4500;
+}
