@@ -27,17 +27,6 @@
     font-display: swap;
 }
 
-.search-bar {
-    display: flex;
-    align-items: center;
-    border: 1px soliid #ccc;
-    border-radius: 6px;
-    padding: 8px 12px;
-    width: 250px;
-    gap: 8px;
-    background: navy;
-}
-
 :root {
     --bg-dark: #0d0d0d;
     --card-dark: #1a1a1a;
