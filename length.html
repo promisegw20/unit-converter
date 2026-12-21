@@ -10,8 +10,8 @@
 </head>
 <body>
     <header>
-        <button type="button">
-            <img src="icons/menu.svg" alt="menu icon" width="30" height="30">
+        <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+            <img id="menuIcon" src="icons/menu.svg" alt="" width="30" height="30">
         </button>
 
         <nav class="menu">
@@ -47,7 +47,7 @@
                 </select>
 
                 <h4>To</h4>
-                <select name="ToUnit" id="ToUnit">
+                <select name="toUnit" id="toUnit">
                     <option value="centimetre">Centimetre</option>
                     <option value="kilometre">Kilometre</option>
                     <option value="metre">Metre</option>
