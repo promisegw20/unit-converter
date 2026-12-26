@@ -45,6 +45,7 @@
 
 body {
     margin: 0;
+    -webkit-tap-highlight-color: transparent;
     min-height: 100vh;
     min-height: 100dvh;
     display: flex;
@@ -54,8 +55,10 @@ body {
     color: var(--text-light);
 }
 
-button {
+button,
+a {
     cursor: pointer;
+    touch-action: manipulation;
 }
 
 .homepage {
@@ -150,6 +153,7 @@ header {
 #menuBtn {
     display: block;
     margin: 8px;
+    transition: transform 0.15s ease;
 }
 
 main {
@@ -185,9 +189,11 @@ main {
     transition: 0.3s ease;
 }
 
-.menu .menu-links li:hover {
-    background: var(--bg-dark);
-    box-shadow: 1px 1px 8px var(--text-muted), -1px -1px 8px var(--text-muted);
+@media (hover: hover) {
+    .menu .menu-links li:hover {
+        background: var(--bg-dark);
+        box-shadow: 1px 1px 8px var(--text-muted), -1px -1px 8px var(--text-muted);
+    }
 }
 
 .menu .menu-links a {
@@ -281,6 +287,19 @@ option:hover {
     border: 2px solid var(--brand-orange);
     border-radius: 20px;
     font-size: 1.3rem;
+    transition: transform 0.15s ease;
+}
+
+#convertBtn:active {
+    transform: scale(0.97);
+}
+
+#menuBtn:active {
+    transform: scale(0.92);
+}
+
+.menu .menu-links a:active {
+    background: var(--bg-dark);
 }
 
 .convertIcon {
