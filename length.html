@@ -5,8 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>unit-converter/length</title>
 
+    <meta name="description" content="Convert between kilometres, metres, centimetres, millimetres and feet. Type a value, pick two units and get an instant, accurate answer.">
+    
+    <meta name="theme-color" content="#0d0d0d">
+
+    <link rel="icon" href="icons/length.svg" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/script.js" defer></script>
+    <script type="module" src="js/length.js"></script>
 </head>
 <body>
     <header>
@@ -16,28 +23,32 @@
 
         <nav class="menu">
             <ul class="menu-links">
-                <li><img src="icons/home.svg" alt="home icon" width="25"><a href="index.html">Home</a></li>
-                <li><img src="icons/mass.svg" alt="mass icon" width="25"><a href="mass.html">Mass</a></li>
-                <li><img src="icons/speed.svg" alt="speed icon" width="25"><a href="speed.html">Speed</a></li>
-                <li><img src="icons/temperature.svg" alt="temperature icon" width="25"><a href="temperature.html">Temperature</a></li>
-                <li><img src="icons/time.svg" alt="time icon" width="25"><a href="time.html">Time</a></li>
+                <li><a href="index.html"><img src="icons/home.svg" alt="home icon" width="25">Home</a></li>
+
+                <li><a href="mass.html"><img src="icons/mass.svg" alt="mass icon" width="25">Mass</a></li>
+
+                <li><a href="speed.html"><img src="icons/speed.svg" alt="speed icon" width="25">Speed</a></li>
+
+                <li><a href="temperature.html"><img src="icons/temperature.svg" alt="temperature icon" width="25">Temperature</a></li>
+                
+                <li><a href="time.html"><img src="icons/time.svg" alt="time icon" width="25">Time</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <div class="converter-head">
-            <img src="icons/length.svg" alt="" width="100">
-            <h1>Length Converter</h1>
-            <p>Convert between different length units</p>
+            <img src="icons/length.svg" alt="">
+            <h1>Length Converter<span class="styledot">.</span></h1>
+            <p>Convert between different length units.</p>
         </div>
 
         <div class="convert-result">
             <h4>Enter value</h4>
-            <input type="text" name="collectValue" id="collectValue">
+            <input type="number" name="collectValue" id="collectValue" step="any">
 
             <div class="convertValues">
-                <h4>From</h4>
+                <label for="fromUnit">From</label>
                 <select name="fromUnit" id="fromUnit">
                     <option value="kilometre">Kilometre</option>
                     <option value="metre">Metre</option>
@@ -46,20 +57,20 @@
                     <option value="foot">Foot</option>
                 </select>
 
-                <h4>To</h4>
+                <label for="toUnit">To</label>
                 <select name="toUnit" id="toUnit">
+                    <option value="metre">Metre</option>
                     <option value="centimetre">Centimetre</option>
                     <option value="kilometre">Kilometre</option>
-                    <option value="metre">Metre</option>
                     <option value="millimetre">Millimetre</option>
                     <option value="foot">Foot</option>
                 </select>
             </div>
 
-            <button><img src="icons/convert.svg" alt="" width="18">Convert</button>
+            <button type="button" id="convertBtn"><img src="icons/convert.svg" alt="" class="convertIcon" width="18">Convert</button>
             <div class="show-result">
                 <p>Result</p>
-                <input type="number" name="showResult" id="showResult" readonly>
+                <input type="text" name="showResult" id="showResult" readonly>
             </div>
         </div>
     </main>
