@@ -4,6 +4,12 @@ A fast, phone-friendly unit converter built with plain HTML, CSS and JavaScript.
 
 **Live demo:** https://unit-converter-vert-eta-75.vercel.app
 
+### Home page on phone
+![Home page on phone](docs/home-phone.png)
+
+### Length page on laptop
+![Length page on laptop](docs/length-laptop.png)
+
 ## Features
 
 - Five converters on one site, each with its own page
